@@ -1,0 +1,54 @@
+identity:
+  name: pie_pyecharts
+  author: Kangning Zhao
+  label:
+    en_US: Pie Chart Pyecharts
+    zh_Hans: Pyecharts 饼图
+    pt_BR: Gráfico de tortas de Pyecharts
+  # icon: icon.svg
+description:
+  human:
+    en_US: Pie Chart Pyecharts
+    zh_Hans: Pyecharts 饼图
+    pt_BR: Gráfico de tortas de Pyecharts
+  llm: generate a pie chart with input data using Pycharts tools
+parameters:
+  - name: data
+    type: string
+    required: true
+    label:
+      en_US: data
+      zh_Hans: 数据
+      pt_BR: dados
+    human_description:
+      en_US: data for generating chart, each number should be separated by ";"
+      zh_Hans: 用于生成图的数据，每个数字之间用 ";" 分隔
+      pt_BR: Os dados utilizados para gerar o gráfico são separados por um ';' entre cada número
+    llm_description: data for generating pie chart, data should be a string contains a list of numbers like "1;2;3;4;5"
+    form: llm
+  - name: labels
+    type: string
+    required: false
+    label:
+      en_US: labels
+      zh_Hans: 标签
+      pt_BR: etiqueta
+    human_description:
+      en_US: labels axis for chart, each text should be separated by ";"
+      zh_Hans: 图的标签，每个文本之间用 ";" 分隔
+      pt_BR: O rótulo da imagem, separado por um ";" entre cada texto
+    llm_description: x axis for bar chart, x axis should be a string contains a list of texts like "a;b;c;1;2" in order to match the data
+    form: llm
+  - name: title
+    type: string
+    required: false
+    label:
+      en_US: title
+      zh_Hans: 标题
+      pt_BR: título
+    human_description:
+      en_US: title for chart
+      zh_Hans: 图的标题
+      pt_BR: Título da imagem
+    llm_description: title for chart
+    form: llm

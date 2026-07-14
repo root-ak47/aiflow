@@ -1,0 +1,17 @@
+identity:
+  author: Kangning Zhao
+  name: chart_pyecharts
+  label:
+    en_US: Chart Pyecharts Generator
+    zh_Hans: Pyecharts 图表生成
+    pt_BR: Geração de gráfico Pyecharts
+  description:
+    en_US: Chart Pyecharts Generator is a tool for generating statistical charts like bar chart, line chart, pie chart, etc.
+    zh_Hans: Pyecharts 图表生成是一个用于生成可视化图表的工具，你可以通过它来生成柱状图、折线图、饼图等各类图表
+    pt_BR: A geração de gráficos Pyecharts é uma ferramenta para gerar gráficos visuais. Você pode usá-lo para gerar vários gráficos, como gráficos de barras, gráficos de linhas e gráficos de pizza.
+  icon: pyechartsicon.png
+  tags:
+    - design
+    - productivity
+    - utilities
+credentials_for_provider:

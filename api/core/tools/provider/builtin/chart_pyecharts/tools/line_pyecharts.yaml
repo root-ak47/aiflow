@@ -1,0 +1,107 @@
+identity:
+  name: line_pyecharts
+  author: Kangning Zhao
+  label:
+    en_US: Line Chart Pyecharts
+    zh_Hans: Pyecharts 折线图
+    pt_BR: Gráfico de Lineras Pycharts
+  # icon: icon.svg
+description:
+  human:
+    en_US: Line Chart Pyecharts
+    zh_Hans: Pyecharts 折线图
+    pt_BR: Gráfico de Lineras Pycharts
+  llm: generate a Line chart with input data using Pycharts tools
+parameters:
+  - name: data1
+    type: string
+    required: true
+    label:
+      en_US: data1
+      zh_Hans: 数据1
+      pt_BR: dados1
+    human_description:
+      en_US: data for generating chart, each number should be separated by ";"
+      zh_Hans: 用于生成折线图的数据，每个数字之间用 ";" 分隔
+      pt_BR: dados para gerar gráfico de Lineras, cada número deve ser separado por ";"
+    llm_description: data for generating Line chart, data should be a string contains a list of numbers like "1;2;3;4;5"
+    form: llm
+  - name: data2
+    type: string
+    required: false
+    label:
+      en_US: data2
+      zh_Hans: 数据2
+      pt_BR: dados2
+    human_description:
+      en_US: data for generating chart, each number should be separated by ";"
+      zh_Hans: 用于生成折线图的数据，每个数字之间用 ";" 分隔
+      pt_BR: dados para gerar gráfico de Lineras, cada número deve ser separado por ";"
+    llm_description: data for generating Line chart, data should be a string contains a list of numbers like "1;2;3;4;5"
+    form: llm
+  - name: x_attr
+    type: string
+    required: false
+    label:
+      en_US: X Axis
+      zh_Hans: X 轴
+      pt_BR: Eixo X
+    human_description:
+      en_US: X axis for chart, each text should be separated by ";"
+      zh_Hans: 折线图的 x 轴，每个文本之间用 ";" 分隔
+      pt_BR: Eixo X para gráfico de Lineras, cada texto deve ser separado por ";"
+    llm_description: x axis for Line chart, x axis should be a string contains a list of texts like "a;b;c;1;2" in order to match the data
+    form: llm
+  - name: tag1
+    type: string
+    required: false
+    label:
+      en_US: Tag1
+      zh_Hans: 标签1
+      pt_BR: Etiqueta1
+    human_description:
+      en_US: tag1 for chart
+      zh_Hans: 折线图的标签1
+      pt_BR: Etiqueta do gráfico de Lineras 1
+    llm_description: tag1 for chart
+    form: llm
+  - name: tag2
+    type: string
+    required: false
+    label:
+      en_US: Tag2
+      zh_Hans: 标签2
+      pt_BR: Etiqueta2
+    human_description:
+      en_US: tag2 for chart
+      zh_Hans: 折线图的标签2
+      pt_BR: Etiqueta do gráfico de Lineras 2
+    llm_description: tag2 for chart
+    form: llm
+  - name: title
+    type: string
+    required: false
+    label:
+      en_US: title
+      zh_Hans: 标题
+      pt_BR: título
+    human_description:
+      en_US: title for chart
+      zh_Hans: 折线图的标题
+      pt_BR: Título do gráfico de Lineras
+    llm_description: title for chart
+    form: llm
+  - name: subtitle
+    type: string
+    required: false
+    label:
+      en_US: subtitle
+      zh_Hans: 副标题
+      pt_BR: legenda
+    human_description:
+      en_US: subtitle for line
+      zh_Hans: 折线图的副标题
+      pt_BR: Legenda do gráfico de barras
+    llm_description: subtitle for line
+    form: llm
+
